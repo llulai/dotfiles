@@ -1,0 +1,20 @@
+{
+    "window.commandCenter": false,
+    "vim.leader": "<space>",
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+        "before": ["<leader>", "s", "f"],
+        "commands": ["workbench.action.quickOpen"]
+        },
+        { "before": ["<leader>", "s", "g"], "commands": ["workbench.action.quickTextSearch"] },
+      {
+        "before": ["<leader>", "s", "e"],
+        "commands": ["workbench.view.explorer"]
+      }
+    ],
+    "breadcrumbs.enabled": true,
+    "window.titleBarStyle": "native",
+    "window.customTitleBarVisibility": "never",
+    "editor.lineNumbers": "relative",
+    "vim.smartRelativeLine": true
+}
